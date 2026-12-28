@@ -1,4 +1,4 @@
-<h1 align="center">留灯社 · Elselume</h1>
+<h1 align="center">留灯社</h1>
 <p align="center">你去忙吧，这里留着灯。</p>
 
 <table>
